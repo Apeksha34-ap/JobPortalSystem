@@ -1,5 +1,12 @@
 -- Company Data
 
+INSERT INTO job (description, location, salary, title, company_id) VALUES
+('Develop Spring Boot REST APIs','Pune','600000','Java Developer',3),
+('Develop enterprise applications','Mumbai','700000','Backend Developer',4),
+('Work on Salesforce platform','Pune','500000','Salesforce Developer',5),
+('Create responsive web applications','Remote','450000','Frontend Developer',3),
+('Maintain database and APIs','Mumbai','650000','Full Stack Developer',4);
+
 INSERT INTO company (company_name, email, location, website) VALUES
 ('Infosys','hr@infosys.com','Pune','https://www.infosys.com'),
 ('TCS','hr@tcs.com','Mumbai','https://www.tcs.com'),
@@ -7,13 +14,6 @@ INSERT INTO company (company_name, email, location, website) VALUES
 
 
 -- Job Data
-
-INSERT INTO job (description, location, salary, title, company_id) VALUES
-('Develop Spring Boot REST APIs','Pune','600000','Java Developer',1),
-('Develop enterprise applications','Mumbai','700000','Backend Developer',2),
-('Work on Salesforce platform','Pune','500000','Salesforce Developer',3),
-('Create responsive web applications','Remote','450000','Frontend Developer',1),
-('Maintain database and APIs','Mumbai','650000','Full Stack Developer',2);
 
 
 -- User Data
